@@ -1,4 +1,4 @@
-Removes all elements from map.
+Gives mirrored bi-directional map.
 
 ```javascript
 const BiMap = require('extra-bimap');
@@ -12,8 +12,14 @@ m.set(1, 'a');
 m.set(2, 'b');
 // BiMap [Map] { 1 => 'a', 2 => 'b' }
 
-m.clear();
-// BiMap [Map] {}
+m.mirror;
+// BiMap [Map] { 'a' => 1, 'b' => 2 }
+
+m.mirror.set('b', 3);
+// BiMap [Map] { 'a' => 1, 'b' => 3 }
+
+m.mirror.mirror
+// BiMap [Map] { 1 => 'a', 3 => 'b' }
 ```
 <br>
 <br>
@@ -21,8 +27,8 @@ m.clear();
 ## reference
 
 ```javascript
-BiMap.prototype.clear();
-// return -> undefined
+BiMap.prototype.mirror;
+// return -> mirrored bi-directional map
 ```
 <br>
 <br>
