@@ -20,8 +20,9 @@ var bmb = new BiMap(b);
 ## reference
 
 ```javascript
-BiMap.prototype.mirror;
-// return -> reversed bi-directional map
+new BiMap([iterable])
+// iterable: predefined entries (iterable)
+// return -> bi-directional map
 ```
 <br>
 <br>
