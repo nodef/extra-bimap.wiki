@@ -1,4 +1,4 @@
-Gives mirrored bi-directional map.
+Gives reversed bi-directional map.
 
 ```javascript
 const BiMap = require('extra-bimap');
@@ -28,7 +28,7 @@ m.mirror.mirror
 
 ```javascript
 BiMap.prototype.mirror;
-// return -> mirrored bi-directional map
+// return -> reversed bi-directional map
 ```
 <br>
 <br>
