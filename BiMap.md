@@ -1,25 +1,18 @@
-Gives reversed bi-directional map.
+Creates a bi-directional map, with unique keys to unique values.
 
 ```javascript
 const BiMap = require('extra-bimap');
 
-var m = new BiMap();
+var bm = new BiMap();
 // BiMap [Map] {}
 
-m.set(1, 'a');
-// BiMap [Map] { 1 => 'a' }
-
-m.set(2, 'b');
+var a = [[1, 'a'], [2, 'b']];
+var bma = new BiMap(a);
 // BiMap [Map] { 1 => 'a', 2 => 'b' }
 
-m.mirror;
-// BiMap [Map] { 'a' => 1, 'b' => 2 }
-
-m.mirror.set('b', 3);
-// BiMap [Map] { 'a' => 1, 'b' => 3 }
-
-m.mirror.mirror
-// BiMap [Map] { 1 => 'a', 3 => 'b' }
+var b = new Map([[3, 'c'], [4, 'd']]);
+var bmb = new BiMap(b);
+// BiMap [Map] { 3 => 'c', 4 => 'd' }
 ```
 <br>
 <br>
