@@ -29,6 +29,7 @@ new BiMap([iterable])
 
 ## references
 
+- [BiMap by Guillaume Plique](https://yomguithereal.github.io/mnemonist/bi-map)
 - [bimap by James Daab](https://www.npmjs.com/package/bimap)
 - [Bidirectional Map by Joni Salonen, mawia
 ](https://stackoverflow.com/a/9783084/1413259)
