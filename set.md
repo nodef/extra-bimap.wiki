@@ -14,6 +14,9 @@ m.set(2, 'b');
 
 m.set(2, 'a');
 // Error: BiMap pair is not unique
+
+m.set(2, 'c');
+// BiMap [Map] { 1 => 'a', 2 => 'c' }
 ```
 <br>
 <br>
