@@ -22,7 +22,7 @@ m.delete(1);
 
 ```javascript
 BiMap.prototype.delete(key);
-// key:   key of the element to remove
+// key: key of the element to remove
 // return -> <boolean> true if element was removed
 ```
 <br>
