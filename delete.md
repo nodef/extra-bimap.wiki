@@ -1,4 +1,4 @@
-Adds or updates an element with a specified key and a value to map.
+Removes the specified element from map.
 
 ```javascript
 const BiMap = require('extra-bimap');
@@ -12,11 +12,8 @@ m.set(1, 'a');
 m.set(2, 'b');
 // BiMap [Map] { 1 => 'a', 2 => 'b' }
 
-m.set(2, 'a');
-// Error: BiMap pair is not unique
-
-m.set(2, 'c');
-// BiMap [Map] { 1 => 'a', 2 => 'c' }
+m.delete(1);
+// BiMap [Map] { 2 => 'b' }
 ```
 <br>
 <br>
@@ -24,10 +21,9 @@ m.set(2, 'c');
 ## reference
 
 ```javascript
-BiMap.prototype.set(key, value);
-// key:   key of the element to add
-// value: value of the element to add
-// return -> map (this)
+BiMap.prototype.delete(key);
+// key:   key of the element to remove
+// return -> <boolean> true if element was removed
 ```
 <br>
 <br>
