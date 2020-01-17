@@ -12,13 +12,13 @@ m.set(1, 'a');
 m.set(2, 'b');
 // BiMap [Map] { 1 => 'a', 2 => 'b' }
 
-m.mirror;
+m.inverse;
 // BiMap [Map] { 'a' => 1, 'b' => 2 }
 
-m.mirror.set('b', 3);
+m.inverse.set('b', 3);
 // BiMap [Map] { 'a' => 1, 'b' => 3 }
 
-m.mirror.mirror
+m.inverse.inverse
 // BiMap [Map] { 1 => 'a', 3 => 'b' }
 ```
 <br>
@@ -27,7 +27,7 @@ m.mirror.mirror
 ## reference
 
 ```javascript
-BiMap.prototype.mirror;
+BiMap.prototype.inverse;
 // return -> reversed bi-directional map
 ```
 <br>
@@ -35,6 +35,7 @@ BiMap.prototype.mirror;
 
 ## references
 
+- [BiMap by Guillaume Plique](https://yomguithereal.github.io/mnemonist/bi-map)
 - [bimap by James Daab](https://www.npmjs.com/package/bimap)
 - [Bidirectional Map by Joni Salonen, mawia
 ](https://stackoverflow.com/a/9783084/1413259)
