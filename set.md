@@ -1,17 +1,19 @@
-Escapes string for use in [RegExp].
+Adds or updates an element with a specified key and a value to map.
 
 ```javascript
-require('extra-regexp');
+const BiMap = require('extra-bimap');
 
-RegExp.escape('break. fix.');
-// 'break\\. fix\\.'
-/* note : double backslashes represent a single backslash */
+var m = new BiMap();
+// BiMap [Map] {}
 
-RegExp.escape('(*.*)');
-// '\\(\\*\\.\\*\\)'
+m.set(1, 'a');
+// BiMap [Map] { 1 => 'a' }
 
-RegExp.escape('\\d \\D (?:)');
-// '\\\\d \\\\D \\(\\?:\\)'
+m.set(2, 'b');
+// BiMap [Map] { 1 => 'a', 2 => 'b' }
+
+m.set(2, 'a');
+// Error: BiMap pair is not unique
 ```
 <br>
 <br>
@@ -19,22 +21,23 @@ RegExp.escape('\\d \\D (?:)');
 ## reference
 
 ```javascript
-RegExp.escape(string);
-// string: string to escape
-// return -> string 'escaped string'
+BiMap.prototype.set(key, value);
+// key:   key of the element to add
+// value: value of the element to add
+// return -> map (this)
 ```
 <br>
 <br>
 
 ## references
 
-- [Is there a RegExp.escape function in Javascript? by Andrew Clover](https://stackoverflow.com/a/3561711/1413259)
-- [RegExp.escape Proposal by Benjamin Gruenbaum](https://github.com/benjamingr/RegExp.escape)
-- [Polyfill for RegExp.escape ES7 proposal by Jordan Harband](https://github.com/es-shims/regexp.escape)
-- [escape-string-regexp by Sindre Sorhus](https://github.com/sindresorhus/escape-string-regexp)
-- [XRegExp.escape(str) by Steven Levithan](http://xregexp.com/api/#escape)
-- [lodash.escaperegexp by John-David Dalton, Mathias Bynens](https://www.npmjs.com/package/lodash.escaperegexp)
-- [RegExp - JavaScript by MDN contributors](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp)
-
-
-[RegExp]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp
+- [bimap by James Daab](https://www.npmjs.com/package/bimap)
+- [Bidirectional Map by Joni Salonen, mawia
+](https://stackoverflow.com/a/9783084/1413259)
+- [Bi-directional Map in Java? by Willie Scholtz, Danijel](https://stackoverflow.com/a/10699528/1413259)
+- [Chapter 13. Boost.Bimap by Boris Schäling](https://theboostcpplibraries.com/boost.bimap)
+- [Chapter 1. Boost.Bimap by Matias Capeletto](https://www.boost.org/doc/libs/1_68_0/libs/bimap/doc/html/index.html)
+- [Guava's Bidirectional Maps by Dustin Marx](https://dzone.com/articles/guavas-bidirectional-maps)
+- [Interface BiMap<K,V>](https://guava.dev/releases/19.0/api/docs/com/google/common/collect/BiMap.html)
+- [Map by MDN contributors](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map)
+- [Bidirectional map](https://en.wikipedia.org/wiki/Bidirectional_map)
