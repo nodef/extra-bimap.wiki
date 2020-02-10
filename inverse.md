@@ -2,7 +2,7 @@ Gives reversed bi-directional map.
 
 ```javascript
 BiMap.prototype.inverse;
-// return -> reversed bi-directional map
+// --> reversed bi-directional map
 ```
 
 ```javascript
