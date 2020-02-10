@@ -3,7 +3,7 @@ Removes the specified element from map.
 ```javascript
 BiMap.prototype.delete(key);
 // key: key of the element to remove
-// return -> <boolean> true if element was removed
+// --> <boolean> true if element was removed
 ```
 
 ```javascript
