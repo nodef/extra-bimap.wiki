@@ -9,15 +9,15 @@ new BiMap([iterable])
 ```javascript
 const BiMap = require('extra-bimap');
 
-var bm = new BiMap();
+var m = new BiMap();
 // BiMap [Map] {}
 
 var a = [[1, 'a'], [2, 'b']];
-var bma = new BiMap(a);
+var ma = new BiMap(a);
 // BiMap [Map] { 1 => 'a', 2 => 'b' }
 
 var b = new Map([[3, 'c'], [4, 'd']]);
-var bmb = new BiMap(b);
+var mb = new BiMap(b);
 // BiMap [Map] { 3 => 'c', 4 => 'd' }
 ```
 <br>
