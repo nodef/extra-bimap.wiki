@@ -3,7 +3,7 @@ Creates a bi-directional map, with unique keys to unique values.
 ```javascript
 new BiMap([iterable])
 // iterable: predefined entries (iterable)
-// return -> bi-directional map
+// --> bi-directional map
 ```
 
 ```javascript
