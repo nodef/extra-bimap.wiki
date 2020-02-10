@@ -2,7 +2,7 @@ Removes all elements from map.
 
 ```javascript
 BiMap.prototype.clear();
-// return -> undefined
+// --> undefined
 ```
 
 ```javascript
