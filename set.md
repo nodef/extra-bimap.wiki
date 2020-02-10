@@ -4,7 +4,7 @@ Adds or updates an element with a specified key and a value to map.
 BiMap.prototype.set(key, value);
 // key:   key of the element to add
 // value: value of the element to add
-// return -> map (this)
+// --> map (this)
 ```
 
 ```javascript
